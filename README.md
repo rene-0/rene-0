@@ -1,4 +1,9 @@
-## Hi there 👋
+Olá! Sou Renê Nunes Colombaro, Desenvolvedor FullStack com foco em Javascript, Typescript, Node.js, React.js, APIs REST e PostgreSQL.
+
+Desenvolvi projetos variados desde e-commerce, ERP fabril a plataformas de multi-atendimento.
+
+Atualmente, busco novas oportunidades para trabalhar como **Desenvolvedor Web FullStack**.
+
 
 <!--
 **rene-0/rene-0** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
