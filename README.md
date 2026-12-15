@@ -6,7 +6,7 @@ Focado em Javascript, Typescript, Node.js, React.js, APIs REST e PostgreSQL, bus
 Atualmente, busco novas oportunidades para trabalhar como **Desenvolvedor Web FullStack**.
 
 ### Contato:
-Whatssapp (**preferencial**): [+55 14 981401696](https://wa.me/5514981401696)
+[Whatssapp](https://wa.me/5514981401696): +55 14 98140-1696 (**meio de contato preferencial**)
 
 [Linkedin](https://www.linkedin.com/in/rene-nunes-colombaro/)
 
