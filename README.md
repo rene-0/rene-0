@@ -1,8 +1,14 @@
-Olá! Sou Renê Nunes Colombaro, Desenvolvedor FullStack com foco em Javascript, Typescript, Node.js, React.js, APIs REST e PostgreSQL.
+### Renê Nunes Colombaro
+**Desenvolvedor FullStack**
 
-Desenvolvi projetos variados desde e-commerce, ERP fabril a plataformas de multi-atendimento.
+Focado em Javascript, Typescript, Node.js, React.js, APIs REST e PostgreSQL, busco desenvolver projetos variados, gosto de aprender coisas novas e de me desafiar. Por enquanto, tive a oportunidade de desenvolver desde projetos e-commerce, ERP fabril a plataformas de multi-atendimento.
 
 Atualmente, busco novas oportunidades para trabalhar como **Desenvolvedor Web FullStack**.
+
+### Contato:
+Whatssapp (**preferencial**): [+55 14 981401696](https://wa.me/5514981401696)
+
+[Linkedin](https://www.linkedin.com/in/rene-nunes-colombaro/)
 
 
 <!--
