@@ -5,6 +5,11 @@ Focado em Javascript, Typescript, Node.js, React.js, APIs REST e PostgreSQL, bus
 
 Atualmente, busco novas oportunidades para trabalhar como **Desenvolvedor Web FullStack**.
 
+# Stack principal :zap:
+[![My Skills](https://skillicons.dev/icons?i=js,ts,nodejs,react,postgres)](https://skillicons.dev)
+### Outras
+HTML5 · CSS3 · Jest · Docker · WordPress · Tailwind CSS · Next.js · React Native · PHP · API REST · GIT · CI/CD
+
 ### Contato:
 [Whatssapp](https://wa.me/5514981401696): +55 14 98140-1696 (**meio de contato preferencial**)
 
